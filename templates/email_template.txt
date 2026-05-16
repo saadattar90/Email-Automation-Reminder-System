@@ -1,0 +1,11 @@
+Hello {name},
+
+This is an automated reminder.
+
+Subject:
+{subject}
+
+Message:
+{message}
+
+Thank You
